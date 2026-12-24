@@ -24,7 +24,7 @@ I'm a **QA Automation Engineer with 2 years of experience** in Software Testing,
 Validating real-world business workflows, and building reliable automation frameworks to improve software quality.
 
 - 🔍 Experienced in Manual and Automation Testing.
-- 🤖 Automation testing using Playwright, Selenium WebDriver, and Java.
+- 🤖 Automation testing using Playwright, Selenium ,and Java/Javascript.
 - 📱 Working with Appium for Mobile Automation Testing.
 - 🔗 API Testing using Postman and REST Assured.
 - 🗄️ Database validation using MongoDB.
