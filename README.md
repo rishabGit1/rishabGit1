@@ -35,64 +35,20 @@ Validating real-world business workflows, and building reliable automation frame
 
 ---
 
-## 🛠️ Technical Skills
 
-<table>
-<tr>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" height="48" alt="Selenium"/>
-<br/><br/><strong>SELENIUM</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/playwright/2EAD33" width="48" height="48" alt="Playwright"/>
-<br/><br/><strong>PLAYWRIGHT</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/appium/EE376D" width="48" height="48" alt="Appium"/>
-<br/><br/><strong>APPIUM</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/jenkins/D24939" width="48" height="48" alt="Jenkins"/>
-<br/><br/><strong>JENKINS</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="48" height="48" alt="CI/CD"/>
-<br/><br/><strong>CI/CD</strong>
-<br/><br/>
-</td>
-</tr>
-<tr>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/apachejmeter/D22128" width="48" height="48" alt="JMeter"/>
-<br/><br/><strong>JMETER</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman"/>
-<br/><br/><strong>POSTMAN</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48" alt="GitHub"/>
-<br/><br/><strong>GITHUB</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" height="48" alt="MongoDB"/>
-<br/><br/><strong>MONGODB</strong>
-<br/><br/>
-</td>
-<td align="center" width="20%">
-<img src="https://img.shields.io/badge/AI-Tools-7B61FF?style=flat-square" width="55" alt="AI Tools"/>
-<br/><br/><strong>ANTIGRAVITY</strong>
-<br/><br/>
-</td>
-</tr>
-</table>
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,javascript,git,github,mongodb,jenkins,postman,figma,docker&theme=dark" />
+</p>
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" height="48" alt="Selenium"/>
+  <img src="https://cdn.simpleicons.org/playwright/2EAD33" width="48" height="48" alt="Playwright"/>
+  <img src="https://cdn.simpleicons.org/appium/EE376D" width="48" height="48" alt="Appium"/>
+  <img src="https://cdn.simpleicons.org/apachejmeter/D22128" width="48" height="48" alt="JMeter"/>
+</p>
+
 
 ### 💻 Programming Languages & Other Tools
 
