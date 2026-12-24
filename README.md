@@ -174,19 +174,6 @@ I enjoy identifying defects, validating real-world business workflows, and build
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishabGit1&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabGit1&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rishabGit1&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
 ## ✍️ Articles & Knowledge Sharing
 
 I also share my learning experiences and technical knowledge about Software Testing.
