@@ -4,14 +4,14 @@
 <h3 align="center">QA Automation Engineer | Software Quality Assurance</h3>
 
 <p align="center">
-  <a href="https://rishabh-portfolioqa.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-blue?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://rishabh-portfolioqa.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/rishabhkawale" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/rishabhkawale">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:rishabhkawle@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -19,96 +19,148 @@
 
 ## 👨‍💻 About Me
 
-I'm a **QA Automation Engineer with 3 years of experience** in Software Testing, working on web and mobile applications across multiple domains, including E-commerce, Healthcare, Travel, and Social Applications.
+I'm a **QA Automation Engineer with 2 years of experience** in Software Testing, working across web and mobile applications in domains like E-commerce, Healthcare, Travel, and Social Applications.
 
-I have experience in both Manual and Automation Testing, with a strong focus on test planning, identifying defects, validating business workflows, and improving application quality.
+I enjoy identifying defects, validating real-world business workflows, and building reliable automation frameworks to improve software quality.
 
-- 🔍 Experienced in Manual Testing and Automation Testing.
-- 🤖 Working with Playwright, Selenium WebDriver, and Java.
-- 📱 Exploring Mobile Automation Testing using Appium.
-- 🔗 Experienced in API Testing using Postman and REST Assured.
+- 🔍 Experienced in Manual and Automation Testing.
+- 🤖 Automation testing using Playwright, Selenium WebDriver, and Java.
+- 📱 Working with Appium for Mobile Automation Testing.
+- 🔗 API Testing using Postman and REST Assured.
 - 🗄️ Database validation using MongoDB.
-- ⚡ Familiar with Performance Testing using JMeter.
-- 🚀 Currently exploring AI in Software Testing and LLM Testing.
+- ⚡ Performance Testing using JMeter.
+- 🚀 Exploring AI Testing and LLM-based application testing.
+
+🌐 **Portfolio:** [rishabh-portfolioqa.netlify.app](https://rishabh-portfolioqa.netlify.app/)
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Automation Testing**
-<br/>
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-EE376D?style=flat-square&logo=appium&logoColor=white)
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" height="48" alt="Selenium"/>
+<br/><br/><strong>SELENIUM</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/playwright/2EAD33" width="48" height="48" alt="Playwright"/>
+<br/><br/><strong>PLAYWRIGHT</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/appium/EE376D" width="48" height="48" alt="Appium"/>
+<br/><br/><strong>APPIUM</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/jenkins/D24939" width="48" height="48" alt="Jenkins"/>
+<br/><br/><strong>JENKINS</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="48" height="48" alt="CI/CD"/>
+<br/><br/><strong>CI/CD</strong>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/apachejmeter/D22128" width="48" height="48" alt="JMeter"/>
+<br/><br/><strong>JMETER</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman"/>
+<br/><br/><strong>POSTMAN</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48" alt="GitHub"/>
+<br/><br/><strong>GITHUB</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" height="48" alt="MongoDB"/>
+<br/><br/><strong>MONGODB</strong>
+<br/><br/>
+</td>
+<td align="center" width="20%">
+<img src="https://img.shields.io/badge/AI-Tools-7B61FF?style=flat-square" width="55" alt="AI Tools"/>
+<br/><br/><strong>ANTIGRAVITY</strong>
+<br/><br/>
+</td>
+</tr>
+</table>
 
-**Programming Languages**
-<br/>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### 💻 Programming Languages & Other Tools
 
-**Manual & API Testing**
-<br/>
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![REST Assured](https://img.shields.io/badge/REST%20Assured-4CAF50?style=flat-square)
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,javascript,mongodb,git,github,postman,jenkins,figma&theme=dark" />
+</p>
 
-**Database & Tools**
-<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+### 🧪 Testing Expertise
 
-**Testing Methodologies**
-<br/>
-- Functional, Regression, Smoke, Sanity and Integration Testing
-- UI Testing and End-to-End Testing
-- Cross-Browser and Mobile Application Testing
-- API Testing and Database Validation
-- Bug Reporting, Retesting and Defect Tracking
-- Performance and Load Testing
+- Functional Testing
+- Regression Testing
+- Smoke & Sanity Testing
+- Integration Testing
+- UI & End-to-End Testing
+- API Testing
+- Database Testing
+- Cross-Browser Testing
+- Mobile Application Testing
+- Performance Testing
+- Bug Reporting & Defect Tracking
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. Playwright Web Automation Framework
+
 **Tech Stack:** Playwright | JavaScript | Node.js
 
 - Developed a reusable automation framework using Playwright.
 - Implemented Page Object Model (POM).
 - Created reusable components and test fixtures.
-- Configured test execution and browser settings.
-- Integrated screenshots and trace collection for debugging.
+- Configured browser settings and test execution.
+- Implemented screenshots and trace collection for debugging.
 
-🔗 **[View Automation Framework](https://github.com/rishabGit1/playwright-web-automation-framework)**
+🔗 [View GitHub Repository](https://github.com/rishabGit1/playwright-web-automation-framework)
 
 ### 2. MyTravelKaki – Travel Booking Platform
+
 **Domain:** Travel & Booking
 
-- Tested user-facing application, travel agent portal, and admin panel.
-- Validated authentication, profile management, tour booking, and cancellation workflows.
-- Tested payment, refunds, vouchers, discounts, and transactions.
-- Performed functional, regression, API, and database testing.
+- Tested user application, travel agent portal, and admin panel.
+- Validated authentication, profile, and tour booking workflows.
+- Tested cancellations, refunds, vouchers, and payment workflows.
+- Performed functional, API, regression, and database testing.
 
 ### 3. E-commerce Platform
+
 **Domain:** E-commerce
 
 - Tested customer-facing web and mobile applications.
-- Validated product, cart, checkout, and order management workflows.
-- Tested admin-side product and bulk upload functionalities.
-- Performed API, regression, and performance testing.
+- Validated product, cart, checkout, and order management.
+- Tested admin-side product management and bulk uploads.
+- Performed functional, API, regression, and performance testing.
 
 ### 4. Healthcare Application
+
 **Domain:** Healthcare
 
-- Tested patient, nutritionist, and admin workflows.
-- Validated application functionality and user interactions.
+- Tested patient, nutritionist, and admin modules.
+- Validated application workflows and user interactions.
 - Performed functional, UI, and API testing.
 
-👉 **[Explore All My Projects](https://rishabh-portfolioqa.netlify.app/)**
+<p align="center">
+  <a href="https://rishabh-portfolioqa.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore%20All%20Projects-Visit%20My%20Portfolio-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
@@ -116,21 +168,21 @@ I have experience in both Manual and Automation Testing, with a strong focus on 
 
 - Advanced Playwright Automation
 - Appium Mobile Automation
+- API Automation with REST Assured
 - AI-powered Software Testing
 - LLM Application Testing
-- API Automation with REST Assured
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishabGit1&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabGit1&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rishabGit1&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabGit1&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rishabGit1&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=rishabGit1&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -139,7 +191,7 @@ I have experience in both Manual and Automation Testing, with a strong focus on 
 
 I also share my learning experiences and technical knowledge about Software Testing.
 
-📝 **[Read My Articles on Medium](https://medium.com/@rishabhkawle)**
+📝 [Read My Articles on Medium](https://medium.com/@rishabhkawle)
 
 ---
 
@@ -147,18 +199,16 @@ I also share my learning experiences and technical knowledge about Software Test
 
 I'm always interested in connecting with QA professionals, learning new technologies, and exploring new career opportunities.
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/rishabhkawale">
-    <img src="https://img.shields.io/badge/LinkedIn-Rishabh%20Kawle-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:rishabhkawle@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://rishabh-portfolioqa.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20Projects-green?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
-<p align="center">
-  <b>Quality is not an act, it is a habit. 🚀</b>
-</p>
+<h3 align="center">💡 Quality is not an act, it is a habit. 🚀</h3>
