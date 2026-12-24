@@ -21,7 +21,7 @@
 
 I'm a **QA Automation Engineer with 2 years of experience** in Software Testing, working across web and mobile applications in domains like E-commerce, Healthcare, Travel, and Social Applications.
 
-I enjoy identifying defects, validating real-world business workflows, and building reliable automation frameworks to improve software quality.
+Validating real-world business workflows, and building reliable automation frameworks to improve software quality.
 
 - 🔍 Experienced in Manual and Automation Testing.
 - 🤖 Automation testing using Playwright, Selenium WebDriver, and Java.
