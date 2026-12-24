@@ -36,18 +36,55 @@ Validating real-world business workflows, and building reliable automation frame
 ---
 
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,javascript,git,github,mongodb,jenkins,postman,figma,docker&theme=dark" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" height="48" alt="Selenium"/>
+      <br/><br/><strong>SELENIUM</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://raw.githubusercontent.com/microsoft/playwright.dev/main/static/img/playwright-logo.svg" width="48" height="48" alt="Playwright"/>
+      <br/><br/><strong>PLAYWRIGHT</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/appium/EE376D" width="48" height="48" alt="Appium"/>
+      <br/><br/><strong>APPIUM</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://www.jenkins.io/images/logos/jenkins/jenkins.svg" width="48" height="48" alt="Jenkins"/>
+      <br/><br/><strong>JENKINS</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="48" height="48" alt="GitHub Actions"/>
+      <br/><br/><strong>CI/CD</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/apachejmeter/D22128" width="48" height="48" alt="JMeter"/>
+      <br/><br/><strong>JMETER</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman"/>
+      <br/><br/><strong>POSTMAN</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48" alt="GitHub"/>
+      <br/><br/><strong>GITHUB</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" height="48" alt="MongoDB"/>
+      <br/><br/><strong>MONGODB</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://antigravity.google/assets/brand/logos/antigravity-symbol-full-color.svg" width="48" height="48" alt="Google Antigravity"/>
+      <br/><br/><strong>ANTIGRAVITY</strong>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/selenium/43B02A" width="48" height="48" alt="Selenium"/>
-  <img src="https://cdn.simpleicons.org/playwright/2EAD33" width="48" height="48" alt="Playwright"/>
-  <img src="https://cdn.simpleicons.org/appium/EE376D" width="48" height="48" alt="Appium"/>
-  <img src="https://cdn.simpleicons.org/apachejmeter/D22128" width="48" height="48" alt="JMeter"/>
-</p>
 
 
 ### 💻 Programming Languages & Other Tools
