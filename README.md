@@ -85,13 +85,6 @@ Validating real-world business workflows, and building reliable automation frame
   </tr>
 </table>
 
-
-
-### 💻 Programming Languages & Other Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,javascript,mongodb,git,github,postman,jenkins,figma&theme=dark" />
-</p>
 ### 🧪 Testing Expertise
 
 - Functional Testing
